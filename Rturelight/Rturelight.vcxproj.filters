@@ -15,8 +15,19 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="Rturelight.cpp">
+    <ClCompile Include="Rturelight.c">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="intenger.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Rturelight.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="intenger.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
