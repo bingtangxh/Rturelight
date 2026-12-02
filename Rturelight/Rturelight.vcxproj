@@ -141,6 +141,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="intdivision.c" />
     <ClCompile Include="intenger.c" />
     <ClCompile Include="Rturelight.c" />
   </ItemGroup>

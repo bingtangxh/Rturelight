@@ -21,6 +21,9 @@
     <ClCompile Include="intenger.c">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="intdivision.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Rturelight.h">
